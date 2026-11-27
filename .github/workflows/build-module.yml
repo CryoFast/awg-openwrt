@@ -3,7 +3,7 @@ name: Create Release on Tag
 on:
   push:
     tags:
-      - "v*.*.*"
+      - "v25.12.6"
   workflow_call:
     inputs:
       tag_name:
